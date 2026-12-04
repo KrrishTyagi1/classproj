@@ -3,24 +3,44 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Lifecycle of a Cotton T-Shirt</title>
+    <title>Lifecycle of a Cotton T-Shirt | Krrish Tyagi</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <header>
-      <div class="container">
+    <header class="hero-header">
+      <div class="container hero-inner">
+        <span class="project-tag">Supply Chain &amp; Environment Project</span>
         <h1>The Lifecycle of a Cotton T-Shirt</h1>
         <p class="subtitle">
-          From Raw Seed to Final Disposal: Inputs, Outputs, and Global Impacts
+          Tracking a plain cotton shirt from raw seeds on a farm to the store
+          shelf and eventually the trash.
         </p>
+        <div class="hero-actions">
+          <a href="#stages" class="btn-primary">See the 7 Stages</a>
+          <a href="#solutions" class="btn-secondary">How to Help</a>
+        </div>
       </div>
     </header>
 
-    <nav>
-      <div class="container">
-        <ul>
+    <nav class="main-nav">
+      <div class="container nav-container">
+        <a href="#" class="nav-brand">Cotton T-Shirt</a>
+
+        <!-- Pure CSS Mobile Menu Toggle (No JS) -->
+        <input type="checkbox" id="menu-toggle" class="menu-checkbox" />
+        <label
+          for="menu-toggle"
+          class="nav-toggle"
+          aria-label="Toggle navigation"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <ul class="nav-links">
           <li><a href="#overview">Overview</a></li>
-          <li><a href="#stages">Lifecycle Stages</a></li>
+          <li><a href="#stages">7 Stages</a></li>
           <li><a href="#environmental">Environmental</a></li>
           <li><a href="#social-economic">Social &amp; Economic</a></li>
           <li><a href="#solutions">Reduce Impact</a></li>
@@ -29,302 +49,487 @@
       </div>
     </nav>
 
-    <main class="container">
-      <section id="overview" class="card">
-        <h2>Overview of a Cotton T-Shirt</h2>
-        <p>
-          A plain cotton T-shirt is one of the most common garments in the
-          world, yet its production relies on a complex global supply chain.
-          Before reaching a retail store, a single shirt travels thousands of
-          kilometers across multiple countries, consuming large quantities of
-          water, energy, and human labor.
+    <main class="container main-wrapper">
+      <!-- Overview Section -->
+      <section id="overview" class="content-card">
+        <div class="section-header">
+          <span class="section-label">Intro</span>
+          <h2>Overview of a Cotton T-Shirt</h2>
+        </div>
+        <p class="lead-text">
+          A basic cotton T-shirt seems pretty simple when you buy it at the
+          mall, but it actually travels around the whole world before reaching
+          your closet.
         </p>
         <p>
-          Examining the complete lifecycle of a cotton T-shirt reveals the
-          hidden costs behind everyday clothing. By breaking down each phase
-          into its required inputs, resulting outputs, and broader
-          externalities, we can better understand how fashion affects both the
-          planet and the people who make our clothes.
+          Each step uses up water, energy, and labor. Looking at the inputs,
+          outputs, and side effects (externalities) of every stage shows how
+          much work and resources go into just one peice of clothing.
+        </p>
+
+        <div class="metrics-grid">
+          <div class="metric-box">
+            <span class="metric-value">2,700 L</span>
+            <span class="metric-desc"
+              >Water needed to make just one cotton shirt</span
+            >
+          </div>
+          <div class="metric-box">
+            <span class="metric-value">7 – 10 kg</span>
+            <span class="metric-desc"
+              >Carbon emissions created over its full life</span
+            >
+          </div>
+          <div class="metric-box">
+            <span class="metric-value">~33%</span>
+            <span class="metric-desc"
+              >Of the carbon footprint comes from washing and drying at
+              home</span
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- Seven Stages Section -->
+      <section id="stages" class="stages-section">
+        <div class="section-header">
+          <span class="section-label">Step by Step</span>
+          <h2>The Seven Stages of Production</h2>
+          <p class="section-intro">
+            Click a stage below or scroll down to see what goes into making a
+            cotton shirt.
+          </p>
+        </div>
+
+        <!-- Stage Quick-Jump Bar -->
+        <div class="stage-roadmap">
+          <a href="#stage-1" class="roadmap-step"><span>01</span> Farming</a>
+          <a href="#stage-2" class="roadmap-step"><span>02</span> Fabric</a>
+          <a href="#stage-3" class="roadmap-step"><span>03</span> Dyeing</a>
+          <a href="#stage-4" class="roadmap-step"><span>04</span> Sewing</a>
+          <a href="#stage-5" class="roadmap-step"><span>05</span> Retail</a>
+          <a href="#stage-6" class="roadmap-step"><span>06</span> Consumer</a>
+          <a href="#stage-7" class="roadmap-step"><span>07</span> Disposal</a>
+        </div>
+
+        <div class="timeline">
+          <!-- Stage 1 -->
+          <article id="stage-1" class="stage-card">
+            <div class="stage-badge">Stage 01</div>
+            <div class="stage-grid">
+              <div class="stage-text">
+                <h3>Cotton Farming</h3>
+                <p>
+                  It starts on large farms in places like India, China, and the
+                  US. Cotton seeds are planted, watered for months, and
+                  harvested once the fluffy white bolls grow.
+                </p>
+                <div class="ioe-grid">
+                  <div class="ioe-item">
+                    <h4>Inputs</h4>
+                    <p>
+                      Cotton seeds, farmland, tons of water for irrigation,
+                      fertilizers, pesticides, and tractor fuel.
+                    </p>
+                  </div>
+                  <div class="ioe-item">
+                    <h4>Outputs</h4>
+                    <p>
+                      Raw harvested cotton and leftover cottonseeds used for
+                      cooking oil or animal feed.
+                    </p>
+                  </div>
+                  <div class="ioe-item external">
+                    <h4>Externalities</h4>
+                    <p>
+                      Drains local water supplies, ruins soil health, and
+                      pesticide runoff pollutes nearby rivers and hurts farm
+                      workers.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <figure class="stage-media">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQY8T3PskujP_NpNIijDRCQug-2SUwHhWsXFC-XG3pjzof7zymA7dlqueQ&s=10"
+                  alt="Cotton bolls growing in a field"
+                  loading="lazy"
+                />
+              </figure>
+            </div>
+          </article>
+
+          <!-- Stage 2 -->
+          <article id="stage-2" class="stage-card">
+            <div class="stage-badge">Stage 02</div>
+            <div class="stage-grid">
+              <div class="stage-text">
+                <h3>Turning Cotton into Fabric</h3>
+                <p>
+                  Raw cotton goes to a ginning plant where machines pull the
+                  soft fibers away from the seeds. The fibers are spun into
+                  thread and knitted into big rolls of plain grey fabric.
+                </p>
+                <div class="ioe-grid">
+                  <div class="ioe-item">
+                    <h4>Inputs</h4>
+                    <p>
+                      Bales of raw cotton, lots of electricity for spinning and
+                      knitting machines, and machine oil.
+                    </p>
+                  </div>
+                  <div class="ioe-item">
+                    <h4>Outputs</h4>
+                    <p>
+                      Spun cotton yarn, rolls of unfinished fabric, and short
+                      scrap fibers.
+                    </p>
+                  </div>
+                  <div class="ioe-item external">
+                    <h4>Externalities</h4>
+                    <p>
+                      High power usage (mostly from fossil fuels) and breathing
+                      problems for workers who inhale cotton dust all day.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <figure class="stage-media">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR29u86_mgTe7yB9FudXL9wDogzvuEpY2SXg6-j9srRTw&s=10"
+                  alt="Cotton spinning machines in a mill"
+                  loading="lazy"
+                />
+              </figure>
+            </div>
+          </article>
+
+          <!-- Stage 3 -->
+          <article id="stage-3" class="stage-card">
+            <div class="stage-badge">Stage 03</div>
+            <div class="stage-grid">
+              <div class="stage-text">
+                <h3>Dyeing and Processing</h3>
+                <p>
+                  Raw fabric is rough and off-white, so factories bleach it,
+                  soften it, and soak it in hot chemical dye baths so it gets
+                  its color and doesnt shrink later.
+                </p>
+                <div class="ioe-grid">
+                  <div class="ioe-item">
+                    <h4>Inputs</h4>
+                    <p>
+                      Unfinished fabric rolls, clean water, chemical dyes,
+                      bleach, and heat to keep the water hot.
+                    </p>
+                  </div>
+                  <div class="ioe-item">
+                    <h4>Outputs</h4>
+                    <p>
+                      Colored, pre-shrunk fabric rolls ready to be cut into
+                      shirts.
+                    </p>
+                  </div>
+                  <div class="ioe-item external">
+                    <h4>Externalities</h4>
+                    <p>
+                      Dirty chemical wastewater often gets dumped straight into
+                      rivers, killing fish and ruining local drinking water.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <figure class="stage-media">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNlH8kOwzG5FCfAAkSi2JwJ3EWEmSmnJG4yJ8BtQVEVQ&s=10"
+                  alt="Dyed fabric hanging to dry"
+                  loading="lazy"
+                />
+              </figure>
+            </div>
+          </article>
+
+          <!-- Stage 4 -->
+          <article id="stage-4" class="stage-card">
+            <div class="stage-badge">Stage 04</div>
+            <div class="stage-grid">
+              <div class="stage-text">
+                <h3>T-Shirt Manufacturing</h3>
+                <p>
+                  The finished fabric is shipped to garment factories. Workers
+                  cut out patterns for the sleeves, collar, and body, then sew
+                  everything together on assembly lines.
+                </p>
+                <div class="ioe-grid">
+                  <div class="ioe-item">
+                    <h4>Inputs</h4>
+                    <p>
+                      Colored cotton fabric, sewing thread, size tags,
+                      electricity, and factory workers.
+                    </p>
+                  </div>
+                  <div class="ioe-item">
+                    <h4>Outputs</h4>
+                    <p>
+                      Finished T-shirts, plastic bags, tags, and leftover fabric
+                      scraps.
+                    </p>
+                  </div>
+                  <div class="ioe-item external">
+                    <h4>Externalities</h4>
+                    <p>
+                      Low pay, long shifts, and unsafe factory buildings in
+                      countries with weak labor laws, plus piles of wasted
+                      fabric scraps.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <figure class="stage-media">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuwVTR93KMR37Xs7sUgvSnUIKYGh2mrL4aiBGS7pOa-Q&s=10"
+                  alt="Workers sewing shirts in a factory"
+                  loading="lazy"
+                />
+              </figure>
+            </div>
+          </article>
+
+          <!-- Stage 5 -->
+          <article id="stage-5" class="stage-card">
+            <div class="stage-badge">Stage 05</div>
+            <div class="stage-grid">
+              <div class="stage-text">
+                <h3>Transportation and Retail</h3>
+                <p>
+                  Finished shirts are packed into cardboard boxes and sent
+                  across oceans on giant cargo ships, then loaded onto trains
+                  and trucks to reach stores.
+                </p>
+                <div class="ioe-grid">
+                  <div class="ioe-item">
+                    <h4>Inputs</h4>
+                    <p>
+                      Cardboard boxes, plastic wrapping, ship fuel, diesel gas,
+                      and store electricity.
+                    </p>
+                  </div>
+                  <div class="ioe-item">
+                    <h4>Outputs</h4>
+                    <p>
+                      Shirts sitting on store racks or shipped to online buyers.
+                    </p>
+                  </div>
+                  <div class="ioe-item external">
+                    <h4>Externalities</h4>
+                    <p>
+                      Air pollution and carbon emissions from ships and trucks,
+                      plus lots of plastic and cardboard trash.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <figure class="stage-media">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF5DUVebLXY5vNQYklpPQ-X2XGaTVHMZFT-lOy_yoBBbNaxIe5c9z2ToY&s=10"
+                  alt="Container ship carrying cargo"
+                  loading="lazy"
+                />
+              </figure>
+            </div>
+          </article>
+
+          <!-- Stage 6 -->
+          <article id="stage-6" class="stage-card">
+            <div class="stage-badge">Stage 06</div>
+            <div class="stage-grid">
+              <div class="stage-text">
+                <h3>Consumer Use</h3>
+                <p>
+                  Once you buy the shirt, you wear it, wash it, and dry it over
+                  and over for months or years. This is actually the longest
+                  part of its lifecycle.
+                </p>
+                <div class="ioe-grid">
+                  <div class="ioe-item">
+                    <h4>Inputs</h4>
+                    <p>
+                      Tap water, laundry soap, and electricity or gas to run the
+                      washer, dryer, and iron.
+                    </p>
+                  </div>
+                  <div class="ioe-item">
+                    <h4>Outputs</h4>
+                    <p>
+                      Clean clothes and dirty drain water full of detergent and
+                      tiny lint fibers.
+                    </p>
+                  </div>
+                  <div class="ioe-item external">
+                    <h4>Externalities</h4>
+                    <p>
+                      Uses a surprising amount of home electricity and
+                      water—about a third of the shirt's total carbon footprint.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <figure class="stage-media">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6GV29lNA-A_3f4U0aZpwagl6l0-TOLDq-UB08cfTpJw&s=10"
+                  alt="Row of washing machines"
+                  loading="lazy"
+                />
+              </figure>
+            </div>
+          </article>
+
+          <!-- Stage 7 -->
+          <article id="stage-7" class="stage-card">
+            <div class="stage-badge">Stage 07</div>
+            <div class="stage-grid">
+              <div class="stage-text">
+                <h3>End of Life</h3>
+                <p>
+                  When the shirt gets ripped, stained, or goes out of style, it
+                  gets thrown away, donated to a thrift store, or shredded for
+                  recycling.
+                </p>
+                <div class="ioe-grid">
+                  <div class="ioe-item">
+                    <h4>Inputs</h4>
+                    <p>
+                      Garbage trucks, landfill space, or sorting and shredding
+                      machines at recycling plants.
+                    </p>
+                  </div>
+                  <div class="ioe-item">
+                    <h4>Outputs</h4>
+                    <p>
+                      Rotting fabric, methane gas, secondhand clothes, or
+                      recycled insulation rags.
+                    </p>
+                  </div>
+                  <div class="ioe-item external">
+                    <h4>Externalities</h4>
+                    <p>
+                      Fills up landfills, releases methane gas as it breaks down
+                      without oxygen, and creates massive piles of discarded
+                      clothes overseas.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <figure class="stage-media">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQS73raNTipAqEsKUKhMIMfqtUK1dWjQDTfghoPIBDTIg&s=10"
+                  alt="Pile of discarded secondhand clothes"
+                  loading="lazy"
+                />
+              </figure>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Environmental Impacts -->
+      <section id="environmental" class="content-card">
+        <div class="section-header">
+          <span class="section-label">Planet Impact</span>
+          <h2>Environmental Impacts</h2>
+        </div>
+        <p>
+          Making cotton T-shirts takes a huge toll on the environment. Cotton is
+          a super thirsty crop—pumping water for cotton farms has literally
+          dried up major lakes like the Aral Sea.
+        </p>
+        <p>
+          On top of that, farm pesticides ruin the soil, coal-powered factories
+          release greenhouse gases, and toxic dye runoff pollutes rivers. By the
+          time a shirt reaches a store, it has already created a heavy carbon
+          and water footprint.
         </p>
       </section>
 
-      <section id="stages">
-        <h2 class="section-heading">The Seven Stages of Production</h2>
-
-        <article class="card stage-card">
-          <h3>1. Cotton Farming</h3>
-          <p>
-            The lifecycle begins on agricultural farms, primarily in major
-            cotton-producing countries such as China, India, the United States,
-            and Brazil. Seeds are planted, nurtured over several months, and
-            harvested once the fluffy white cotton bolls mature.
-          </p>
-          <ul class="details-list">
-            <li>
-              <strong>Inputs:</strong> Cotton seeds, arable land, massive
-              amounts of freshwater for irrigation, synthetic fertilizers,
-              chemical pesticides, and fuel for farming machinery.
-            </li>
-            <li>
-              <strong>Outputs:</strong> Raw harvested seed cotton and cottonseed
-              byproducts used for oil and livestock feed.
-            </li>
-            <li>
-              <strong>Externalities:</strong> Depletion of local freshwater
-              aquifers, soil degradation from monoculture farming, pesticide
-              runoff polluting nearby rivers, and health risks to agricultural
-              workers exposed to toxic chemicals.
-            </li>
-          </ul>
-        </article>
-
-        <article class="card stage-card">
-          <h3>2. Turning Cotton into Fabric</h3>
-          <p>
-            Raw cotton is transported to a ginning facility where machines
-            separate the usable fibers (lint) from the seeds and debris. The
-            clean lint is compressed into bales, sent to spinning mills to be
-            twisted into yarn, and then knitted into large rolls of raw grey
-            fabric.
-          </p>
-          <ul class="details-list">
-            <li>
-              <strong>Inputs:</strong> Raw cotton bales, electrical energy to
-              power gins, carding machines, spinning frames, and industrial
-              knitting looms, along with lubricating oils.
-            </li>
-            <li>
-              <strong>Outputs:</strong> Spun cotton yarn, knitted greige
-              (unfinished) fabric rolls, and short cotton waste fibers.
-            </li>
-            <li>
-              <strong>Externalities:</strong> High electricity consumption
-              (often generated from fossil fuels), greenhouse gas emissions, and
-              respiratory issues among mill workers caused by inhaling fine
-              cotton dust.
-            </li>
-          </ul>
-        </article>
-
-        <article class="card stage-card">
-          <h3>3. Dyeing and Processing</h3>
-          <p>
-            Unfinished cotton fabric is naturally off-white and rough. In
-            textile wet-processing facilities, the fabric is scoured, bleached,
-            softened, and submerged in chemical baths to achieve vibrant colors
-            and shrink resistance.
-          </p>
-          <ul class="details-list">
-            <li>
-              <strong>Inputs:</strong> Unfinished fabric, clean water, synthetic
-              chemical dyes, bleaches, heavy metals, fixing agents, and thermal
-              energy to heat water baths.
-            </li>
-            <li>
-              <strong>Outputs:</strong> Colored, pre-shrunk, finished rolls of
-              cotton fabric ready for garment assembly.
-            </li>
-            <li>
-              <strong>Externalities:</strong> Severe water pollution when
-              untreated chemical wastewater is discharged into rivers, harming
-              aquatic ecosystems and contaminating drinking water for local
-              communities.
-            </li>
-          </ul>
-        </article>
-
-        <article class="card stage-card">
-          <h3>4. T-Shirt Manufacturing</h3>
-          <p>
-            Finished fabric rolls are shipped to cut-and-sew garment factories.
-            Patterns are laid out, cut into sleeves, collars, and body panels,
-            and stitched together by workers operating industrial sewing
-            machines.
-          </p>
-          <ul class="details-list">
-            <li>
-              <strong>Inputs:</strong> Finished cotton fabric, polyester sewing
-              thread, woven neck labels, electricity, and intensive human labor.
-            </li>
-            <li>
-              <strong>Outputs:</strong> Completed cotton T-shirts, packaging
-              materials, and fabric scraps from cutting patterns.
-            </li>
-            <li>
-              <strong>Externalities:</strong> Low wages, long working hours, and
-              unsafe factory conditions in regions with weak labor protections,
-              alongside solid textile waste from discarded off-cuts.
-            </li>
-          </ul>
-        </article>
-
-        <article class="card stage-card">
-          <h3>5. Transportation and Retail</h3>
-          <p>
-            Completed T-shirts are folded, packed into cardboard boxes, and
-            shipped globally via container ships, freight trains, and delivery
-            trucks to distribution centers and retail stores.
-          </p>
-          <ul class="details-list">
-            <li>
-              <strong>Inputs:</strong> Cardboard boxes, plastic polybags, bunker
-              fuel, diesel, gasoline, warehouse electricity, and retail store
-              operations.
-            </li>
-            <li>
-              <strong>Outputs:</strong> T-shirts delivered to storefronts and
-              online shoppers around the world.
-            </li>
-            <li>
-              <strong>Externalities:</strong> Carbon dioxide and sulfur oxide
-              emissions from maritime shipping and trucking, contributing to
-              climate change and urban air pollution, as well as single-use
-              packaging waste.
-            </li>
-          </ul>
-        </article>
-
-        <article class="card stage-card">
-          <h3>6. Consumer Use</h3>
-          <p>
-            Once purchased, the T-shirt enters the longest phase of its
-            lifecycle. Consumers wear, wash, dry, and sometimes iron the garment
-            repeatedly over months or years.
-          </p>
-          <ul class="details-list">
-            <li>
-              <strong>Inputs:</strong> Tap water, laundry detergents, fabric
-              softeners, and electricity or natural gas for washing machines,
-              dryers, and irons.
-            </li>
-            <li>
-              <strong>Outputs:</strong> Clean, wearable clothing and greywater
-              containing detergent residues and shed microfibers.
-            </li>
-            <li>
-              <strong>Externalities:</strong> Significant household energy and
-              water consumption—accounting for roughly one-third of the shirt's
-              total carbon footprint—and chemical runoff from detergents.
-            </li>
-          </ul>
-        </article>
-
-        <article class="card stage-card">
-          <h3>7. End of Life</h3>
-          <p>
-            When a T-shirt becomes worn out, stained, or out of style, it is
-            discarded. Depending on local infrastructure and consumer habits, it
-            is either thrown in the trash, donated, or recycled.
-          </p>
-          <ul class="details-list">
-            <li>
-              <strong>Inputs:</strong> Garbage collection transport, landfill
-              space, or mechanical sorting and shredding equipment for textile
-              recycling.
-            </li>
-            <li>
-              <strong>Outputs:</strong> Decomposed organic matter, methane gas,
-              incinerated ash, secondhand clothing, or recycled industrial
-              insulation rags.
-            </li>
-            <li>
-              <strong>Externalities:</strong> Overcrowded landfills, methane
-              emissions (a potent greenhouse gas) generated when cotton
-              decomposes anaerobically without oxygen, and secondhand textile
-              dumping in developing nations.
-            </li>
-          </ul>
-        </article>
-      </section>
-
-      <section id="environmental" class="card">
-        <h2>Environmental Impacts</h2>
+      <!-- Social and Economic Impacts -->
+      <section id="social-economic" class="content-card">
+        <div class="section-header">
+          <span class="section-label">People &amp; Money</span>
+          <h2>Social and Economic Impacts</h2>
+        </div>
         <p>
-          The cumulative environmental footprint of a single cotton T-shirt is
-          substantial. Producing just one shirt requires approximately 2,700
-          liters of freshwater—enough water for one person to drink for two and
-          a half years. In regions like the Aral Sea basin, intensive cotton
-          irrigation has caused entire bodies of water to shrink drastically.
+          The cotton and clothing industry gives jobs to millions of farmers,
+          truck drivers, and factory workers around the globe, helping economies
+          grow in developing countries.
         </p>
         <p>
-          Additionally, conventional cotton farming relies heavily on synthetic
-          pesticides and fertilizers that degrade soil health and reduce local
-          biodiversity. Across farming, manufacturing, shipping, and home
-          laundry, a single cotton T-shirt generates roughly 7 to 10 kilograms
-          of carbon dioxide equivalent emissions.
+          However, fast fashion pushes brands to make clothes as cheaply as
+          possible. Because of this, many garment workers get paid way below a
+          living wage and have to work long hours in unsafe factories.
         </p>
       </section>
 
-      <section id="social-economic" class="card">
-        <h2>Social and Economic Impacts</h2>
+      <!-- Solutions -->
+      <section id="solutions" class="content-card">
+        <div class="section-header">
+          <span class="section-label">What We Can Do</span>
+          <h2>How We Can Reduce the Impact</h2>
+        </div>
         <p>
-          The cotton and apparel industries provide vital employment and
-          economic growth for millions of farmers, mill operators, and garment
-          workers worldwide, particularly in developing economies. For many
-          families, textile manufacturing serves as a primary source of steady
-          income.
+          We don't have to stop wearing cotton, but changing how we buy and wash
+          clothes makes a big difference:
         </p>
-        <p>
-          However, the rise of fast fashion has placed immense downward pressure
-          on production costs. To keep retail prices low, brands often outsource
-          manufacturing to countries with minimal wage standards and weak
-          workplace safety enforcement. As a result, many garment workers earn
-          below a living wage while facing hazardous working conditions.
-        </p>
+        <div class="solutions-grid">
+          <div class="solution-box">
+            <h4>1. Buy Organic Cotton</h4>
+            <p>
+              Look for tags like GOTS or Better Cotton that ban harsh pesticides
+              and waste less water.
+            </p>
+          </div>
+          <div class="solution-box">
+            <h4>2. Buy Less &amp; Keep Longer</h4>
+            <p>
+              Get better quality shirts that last for years instead of cheap
+              fast fashion that falls apart fast.
+            </p>
+          </div>
+          <div class="solution-box">
+            <h4>3. Wash Cold &amp; Hang Dry</h4>
+            <p>
+              Using cold water and skipping the dryer saves a ton of electricity
+              and keeps shirts from shrinking.
+            </p>
+          </div>
+          <div class="solution-box">
+            <h4>4. Donate or Reuse</h4>
+            <p>
+              Give away shirts you don't wear anymore, or cut old torn ones into
+              cleaning rags instead of trashing them.
+            </p>
+          </div>
+        </div>
       </section>
 
-      <section id="solutions" class="card">
-        <h2>How We Can Reduce the Impact</h2>
+      <!-- Conclusion -->
+      <section id="conclusion" class="content-card conclusion-card">
+        <div class="section-header">
+          <span class="section-label">Wrap Up</span>
+          <h2>Conclusion</h2>
+        </div>
         <p>
-          Both consumers and producers can take practical steps to make the
-          lifecycle of a cotton T-shirt more sustainable:
-        </p>
-        <ul class="details-list">
-          <li>
-            <strong>Choose Certified Sustainable Cotton:</strong> Look for
-            labels such as GOTS (Global Organic Textile Standard) or Better
-            Cotton, which restrict toxic pesticides and promote efficient water
-            management.
-          </li>
-          <li>
-            <strong>Buy Less and Prioritize Quality:</strong> Purchasing
-            durable, well-made shirts and wearing them longer drastically
-            reduces the yearly environmental cost per wear.
-          </li>
-          <li>
-            <strong>Wash Smarter:</strong> Washing clothes in cold water,
-            running full loads, and air-drying on a clothesline instead of using
-            a tumble dryer cuts household energy use and extends fabric life.
-          </li>
-          <li>
-            <strong>Repair, Reuse, and Recycle:</strong> Mend small tears,
-            repurpose old T-shirts as cleaning rags, or drop worn-out textiles
-            at dedicated fabric recycling bins rather than throwing them into
-            regular trash.
-          </li>
-        </ul>
-      </section>
-
-      <section id="conclusion" class="card">
-        <h2>Conclusion</h2>
-        <p>
-          A simple cotton T-shirt is far more than just a basic piece of fabric;
-          it is the final product of an intensive global network involving
-          agriculture, heavy industry, international shipping, and daily
-          household habits. Every stage carries measurable inputs, outputs, and
-          environmental or social consequences. By understanding this complete
-          lifecycle, consumers can make more informed choices that value both
-          natural resources and the people behind the label.
+          A plain cotton T-shirt is way more than just a basic piece of fabric.
+          It connects farms, factories, cargo ships, and our own laundry rooms
+          in one big global chain. Knowing the real inputs and side effects
+          behind our clothes helps us make smarter choices that are better for
+          both the planet and the people making them.
         </p>
       </section>
     </main>
 
-    <footer>
+    <footer class="site-footer">
       <div class="container">
-        <p>
-          &copy; 2026 Krrish Tyagi. All rights reserved TO ME DA
-          GOAT!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-        </p>
+        <p>&copy; 2026 Krrish Tyagi. All rights reserved.</p>
       </div>
     </footer>
   </body>
